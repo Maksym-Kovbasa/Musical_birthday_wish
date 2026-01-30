@@ -11,6 +11,7 @@ body {
   overflow: hidden;
   margin: 0;
   padding: 0;
+  zoom: 0.75;
 }
 
 img {
@@ -48,13 +49,13 @@ span.jump {
 }
 
 #pleaseClick {
-  position: absolute;
+  position: fixed;
   background: hsla(210, 50%, 15%, 0.75);
   font-size: 80%;
   width: 10em;
   text-align: center;
-  left: calc(50vw - 5em);
-  top: 3%;
+  left: calc(50% - 5em);
+  top: 50px;
   animation: jump 1s ease-in-out infinite alternate;
   padding: 15px;
 }
@@ -130,6 +131,7 @@ input[type="range"]::-ms-fill-upper {
   body {
     font-size: 24px;
     letter-spacing: 0.1em;
+    zoom: 1;
   }
 
   #wishes {
@@ -140,9 +142,10 @@ input[type="range"]::-ms-fill-upper {
   }
 
   #pleaseClick {
+    position: fixed;
     font-size: 35px;
     width: 10em;
-    left: calc(50vw - 5em);
+    left: calc(50% - 5em);
     top: 30px;
     padding: 20px;
   }
