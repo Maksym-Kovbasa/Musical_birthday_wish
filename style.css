@@ -137,7 +137,7 @@ input[type="range"]::-ms-fill-upper {
   #wishes {
     width: 85%;
     margin: 120px auto 20px;
-    margin-top: 30%;
+    margin-top: 45%;
     padding: 30px 20px;
   }
 
@@ -145,6 +145,7 @@ input[type="range"]::-ms-fill-upper {
     position: fixed;
     font-size: 35px;
     width: 10em;
+    margin-top: 10%;
     left: calc(50% - 5em);
     top: 30px;
     padding: 20px;
